@@ -59,9 +59,18 @@ def main():
     ap.add_argument('--kjv', required=True)
     ap.add_argument('--out', required=True)
     ap.add_argument('--cache', required=True)
+    ap.add_argument('--luther', default=None, help='local Luther file (Book Chap:Verse<TAB>Text)')
     args = ap.parse_args()
 
     kjv = load_kjv(args.kjv)
+    luth_local = {}
+    if args.luther:
+        for line in open(args.luther, encoding='utf-8'):
+            if '\t' not in line: continue
+            ref, txt = line.rstrip('\n').split('\t', 1)
+            m = re.match(r'((?:\d\s+)?[A-Za-z ]+?)\s+(\d+):(\d+)', ref)
+            if m:
+                luth_local[(m.group(1).strip().lower(), int(m.group(2)), int(m.group(3)))] = txt.strip()
     # gather unique (book, chapter, verses) from blocks
     rows = []
     seen = set()
@@ -86,12 +95,18 @@ def main():
         if not bn:
             out.append(f'## {book} {chap}  (ref: `{raw}`)\n\n_[book not mapped]_\n')
             continue
-        d = fetch_chapter(bn, chap, args.cache)
         luther = {}
-        if d and 'verses' in d:
-            for v in d['verses']:
-                luther[int(v['verse'])] = v['text'].strip()
+        if luth_local:
+            for (bk, c, vv), txt in luth_local.items():
+                if bk == book.lower() and c == chap:
+                    luther[vv] = txt
             fetched_ok += 1
+        else:
+            d = fetch_chapter(bn, chap, args.cache)
+            if d and 'verses' in d:
+                for v in d['verses']:
+                    luther[int(v['verse'])] = v['text'].strip()
+                fetched_ok += 1
         out.append(f'## {book} {chap}  (ref: `{raw}`)')
         out.append('')
         for v in verses:
