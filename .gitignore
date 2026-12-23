@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+_tools/.venv/
+
+# ---- OS / editor / archive junk ----
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/
+*.swp
+
+# ---- Generated / regenerable OCR artifacts ----
+# Page images and per-page OCR text are reproducible from the PDF with
+# _tools/ocr_gaps.py and _tools/tesseract_ocr.py; don't commit them.
+_derived/gaps_pages/
+_derived/ocr_tess/
+_derived/page_images/
+
+# ---- Logs / temp ----
+*.log
+*.tmp

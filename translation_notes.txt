@@ -1,0 +1,19 @@
+Steps used to process
+
+Found document and OCR text on archive.org
+
+attempted google translate of document in .docx format.  Input was too garbled.
+
+Copied and pasted text into Google translate, then copied each page to a separate .txt file, _en_google-001.txt
+
+Used Claude to analyze text and pdf and plan the design for processing the translation.
+
+
+# prompts
+
+ /btw Note that references to verses may sometimes be only a portion of the text of a verse as a commentary, and not
+  necessarily the entire verse, so keep context in mind when quoting verses.  Also for planning, there may be another
+  OCR'd or another already translated source somewhere on the internet.  Or maybe you know of tools to look at the pdf
+  or other souce docs to attempt to read and missing parts, and decipher or remove garbled text.  What other sites
+  like archive.org would be a good source for ancient documents?  Write souces list to an .md file for future
+  research.
