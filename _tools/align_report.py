@@ -3,8 +3,9 @@
 each resolves to a KJV verse in kjv.txt. Also prints the KJV verse text for
 resolved refs. Output markdown with per-block notes."""
 import json, re, sys, argparse
+import os
 
-KJV_PATH = '/home/scottm/projects/bible/researchos/sources/raw/kjv.txt'
+KJV_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'sources','raw','kjv.txt')
 BOOK_ALIASES = {
  'offb':'Revelation','offenbarung':'Revelation','apoc':'Revelation',
  'joh':'John','johannes':'John','matt':'Matthew','matthäus':'Matthew','matthaus':'Matthew',

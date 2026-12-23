@@ -10,11 +10,12 @@ Usage:
       --out OUT.md --lower 0.78 --report REPORT.jsonl
 """
 import argparse
+import os
 import difflib
 import json
 import re
 
-KJV_DEFAULT = '/home/scottm/projects/bible/researchos/sources/raw/kjv.txt'
+KJV_DEFAULT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'sources','raw','kjv.txt')
 QUOTE_RE = re.compile(r'["“„]([^"“”„]{25,1500})["”‟]')
 
 

@@ -7,10 +7,11 @@ Usage:
   python3 -I _tools/get_kjv_verse.py --book Joh --chapter XV --verses 15
 """
 import argparse
+import os
 import re
 import sys
 
-KJV_PATH = '/home/scottm/projects/bible/researchos/sources/raw/kjv.txt'
+KJV_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'sources','raw','kjv.txt')
 
 BOOK_ALIASES = {
     'offb': 'Revelation', 'offenbarung': 'Revelation', 'apoc': 'Revelation',

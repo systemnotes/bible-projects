@@ -11,6 +11,7 @@ Usage:
       --out _derived/verse_reference_table.md --cache _derived/luther_cache
 """
 import argparse, json, os, re, subprocess, sys
+import os
 
 BOOK_NUM = {
  'Genesis':1,'Psalms':19,'Isaiah':23,'Jeremiah':24,'Daniel':27,'Hosea':28,
