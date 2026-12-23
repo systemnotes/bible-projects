@@ -57,23 +57,41 @@ def main():
              'Pages below are sorted worst-first. For each, open the rendered image to read the',
              'original Fraktur text. Greek/Latin words (e.g. μυστήριον, Latin phrases) are often',
              'dropped by the OCR entirely — check those spots against the image.', '']
-    lines.append('| PDF page | printed page | OCR score | tokens | image |')
-    lines.append('|---|---|---|---|---|')
-
     def printed_num(p):
         m = re.search(r'\((\d{1,3})\)', p[:200])
-        return m.group(1) if m else '?'
+        return int(m.group(1)) if m else None
 
-    for s, n, r, pnum, p in worst:
+    # infer the offset (PDF page - printed page) from pages that do show a number
+    offs = {}
+    for s0, n0, r0, pn0, p0 in scored:
+        pn = printed_num(p0)
+        if pn:
+            offs[pn0 - pn] = offs.get(pn0 - pn, 0) + 1
+    offset = max(offs, key=offs.get) if offs else 20
+
+    def printed_of(pnum, p):
+        pn = printed_num(p)
+        if pn:
+            return pn
+        v = pnum - offset
+        return v if 0 < v else '?'
+
+    lines.append('| PDF page | printed page | OCR score | tokens | image | surrounding text |')
+    lines.append('|---|---|---|---|---|---|')
+    for s0, n0, r0, pnum, p in worst:
         img = f'{args.imgdir}/p{pnum:03d}.png'
-        lines.append(f'| {pnum} | {printed_num(p)} | {s:.2f} | {n} | {os.path.basename(img)} |')
+        clean = re.sub(r'\s+', ' ', p.strip())[:90].replace('|', ' ')
+        lines.append(f'| {pnum} | {printed_of(pnum, p)} | {s0:.2f} | {n0} | {os.path.basename(img)} | {clean} |')
 
+    lines.append('')
+    lines.append('*(Printed page is the number in parentheses at the top of the scan. Where OCR did not')
+    lines.append('capture it, it is inferred as PDF page − %d.)*' % offset)
     lines.append('')
     lines.append('## Per-page snippets (worst 25)')
     lines.append('')
-    for s, n, r, pnum, p in worst[:25]:
+    for s0, n0, r0, pnum, p in worst[:25]:
         clean = re.sub(r'\s+', ' ', p.strip())[:700]
-        lines.append(f'### PDF page {pnum} (score {s:.2f}) — `{args.imgdir}/p{pnum:03d}.png`')
+        lines.append(f'### PDF page {pnum} (printed page {printed_of(pnum, p)}, score {s0:.2f}) — `{args.imgdir}/p{pnum:03d}.png`')
         lines.append('')
         lines.append('> ' + clean)
         lines.append('')
