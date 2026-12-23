@@ -1,4 +1,5 @@
 ---
+version: "0.1.0"
 title: "The Mystery of the Apocalyptic Woman Giving Birth in the End Times"
 subtitle: "With Which a New Church Era Begins, and Which Is the Great Sign in Heaven — Opened according to Its True Meaning, especially from Revelation 12"
 author: "Johann Wilhelm Petersen (1649–1727)"
