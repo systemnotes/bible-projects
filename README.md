@@ -25,6 +25,10 @@ _tools/get_kjv_verse.py       -> KJV verse lookup helper
 ```
 Swap `--source` (and keep `--kjv`) to run the same pipeline on another text.
 
+## Publish
+- **`PUBLISHING.md`** — how to publish to GitHub, GitHub Pages (site from `docs/`), and archive.org
+- **`docs/`** — ready-to-serve GitHub Pages site: `index.html` landing page + HTML book + PDF/DOCX/ODT downloads
+
 ## Sources
 - `Revelation_de.txt` — German OCR (Internet Archive id `10413571bsb`)
 - `German_Revelation_notes_10413571bsb_text.pdf` — original scan (215 pp.)

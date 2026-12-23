@@ -71,31 +71,26 @@ to the conversion of the Jews.
 [Fragmentary text follows]
 The Twelfth Chapter
 of the Holy Revelation.
-Then the temple of God was
-opened in heaven, and the
-ark of His testament was
-seen within His temple; and there
-occurred flashes of lightning, and[…] and an earthquake, and a[…] 1. And a great — — appeared in the sky / a woman clothed with the sun / and the moon under her feet / and
-a crown of twelve
-5. It was known that she was God / and cried / and was in the distress of childbirth / and had great agony during childbirth.
-And another sign appeared in the sky
-1. And there was a great fall
-Saying, it had seven heads / and ten horns / and on its head crowns.
-4. And its tail drew the third Part of the stars / and threw them down to the earth. And the dragon stood before the woman who was to give birth, so that when she had given birth,
-he would devour her child.
-5. And she bore a son, a boy, who was to shepherd all the heathens with the iron rod, and her child was taken up to God and his throne.
-6. And the woman fled into the desert, where God had prepared a place for her, so that she might be nourished there for 260 days.
-7. And a war arose in Him⸗
-8. And […] did not prevail, nor was their
-| place found any longer in heaven.
-9. And the great dragon was cast out—the ancient serpent, who is called the Devil and Satan, who deceives the whole world—he was cast down to the earth, and his angels were cast down with him.
-[…] which said in heaven: "Now have come the salvation, and the power, and the kingdom, and the authority of our God and of His Christ, for he has been cast out who accused them[…] "
-[…] and they have overcome him by
-the blood of the Lamb and by the word of their testimony, and they did not love their lives even unto death.
-12. Therefore rejoice, O heavens,
-[…] and you who dwell in them.
-Grace be to you and peace from Him who is, and who was, and who is to come, and from the seven Spirits who are before His throne, and from Jesus Christ, who is the faithful witness, the firstborn from the dead, and the ruler over the kings of the earth—He who has loved us and washed us from our sins with His own blood, and has made us kings and priests before God. […] and to the Father—to Him be
-glory and power from eternity to eternity!
+
+*The text quoted here is Revelation 11:19–12:12 (KJV):*
+
+> **19.** And the temple of God was opened in heaven, and there was seen in his temple the ark of his testament: and there were lightnings, and voices, and thunderings, and an earthquake, and great hail. *(Revelation 11:19)*
+> **1.** And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars: *(Revelation 12:1)*
+> **2.** And she being with child cried, travailing in birth, and pained to be delivered. *(Revelation 12:2)*
+> **3.** And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads. *(Revelation 12:3)*
+> **4.** And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born. *(Revelation 12:4)*
+> **5.** And she brought forth a man child, who was to rule all nations with a rod of iron: and her child was caught up unto God, and [to] his throne. *(Revelation 12:5)*
+> **6.** And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred [and] threescore days. *(Revelation 12:6)*
+> **7.** And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels, *(Revelation 12:7)*
+> **8.** And prevailed not; neither was their place found any more in heaven. *(Revelation 12:8)*
+> **9.** And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him. *(Revelation 12:9)*
+> **10.** And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night. *(Revelation 12:10)*
+> **11.** And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death. *(Revelation 12:11)*
+> **12.** Therefore rejoice, [ye] heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time. *(Revelation 12:12)*
+
+> **4.** John to the seven churches which are in Asia: Grace [be] unto you, and peace, from him which is, and which was, and which is to come; and from the seven Spirits which are before his throne; *(Revelation 1:4)*
+> **5.** And from Jesus Christ, [who is] the faithful witness, [and] the first begotten of the dead, and the prince of the kings of the earth. Unto him that loved us, and washed us from our sins in his own blood, *(Revelation 1:5)*
+> **6.** And hath made us kings and priests unto God and his Father; to him [be] glory and dominion for ever and ever. Amen. *(Revelation 1:6)*
 I saw, he says, in the right hand of Him who
 sat upon the throne, a book written
 on the inside and on the outside, sealed with seven

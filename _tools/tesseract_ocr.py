@@ -13,18 +13,24 @@ import argparse, os, subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 
 def ocr_page(args):
-    pdf, pnum, dpi, lang, psm, outdir = args
+    pdf, pnum, dpi, lang, psm, outdir, timeout = args
     tmpd = tempfile.mkdtemp(prefix='ocr_')
     base = os.path.join(tmpd, f'p{pnum:03d}')
-    subprocess.run(['pdftoppm', '-f', str(pnum), '-l', str(pnum), '-r', str(dpi),
-                    '-gray', '-singlefile', pdf, base], capture_output=True)
+    try:
+        subprocess.run(['pdftoppm', '-f', str(pnum), '-l', str(pnum), '-r', str(dpi),
+                        '-gray', '-singlefile', pdf, base], capture_output=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return (pnum, '[OCR timeout: render]')
     img = base + '.pgm'
     if not os.path.exists(img):
         img = base + '.png'
     if not os.path.exists(img):
         return (pnum, '')
-    subprocess.run(['tesseract', img, base, '-l', lang, '--psm', str(psm)],
-                   capture_output=True)
+    try:
+        subprocess.run(['tesseract', img, base, '-l', lang, '--psm', str(psm)],
+                       capture_output=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return (pnum, '[OCR timeout: tesseract]')
     txt = ''
     if os.path.exists(base + '.txt'):
         txt = open(base + '.txt', encoding='utf-8', errors='replace').read()
@@ -42,7 +48,8 @@ def main():
     ap.add_argument('--dpi', type=int, default=300)
     ap.add_argument('--lang', default='deu+Fraktur+grc+lat')
     ap.add_argument('--psm', default='6')
-    ap.add_argument('--workers', type=int, default=4)
+    ap.add_argument('--workers', type=int, default=3)
+    ap.add_argument('--timeout', type=int, default=180)
     ap.add_argument('--first', type=int, default=1)
     ap.add_argument('--last', type=int, default=0)
     args = ap.parse_args()
@@ -55,7 +62,7 @@ def main():
         if line.startswith('Pages:'):
             npages = int(line.split()[-1])
     last = args.last or npages
-    jobs = [(args.pdf, p, args.dpi, args.lang, args.psm, args.outdir)
+    jobs = [(args.pdf, p, args.dpi, args.lang, args.psm, args.outdir, args.timeout)
             for p in range(args.first, last + 1)]
 
     results = {}
