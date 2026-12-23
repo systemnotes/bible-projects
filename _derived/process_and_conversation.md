@@ -121,3 +121,22 @@ python3 -I _tools/assemble_book.py   --source _derived/Revelation_en_kjv.md --re
 ```
 
 See `next_steps.md` for the DOCX/ODT/PDF conversion commands.
+---
+
+## 8. Luther Bible reference + KJV quote fixes (round 3)
+
+Petersen (c. 1710) quotes **Luther's Bible**. Confirmed by matching the OCR fragments to
+**Luther 1545** (getbible.net `luther1545`): e.g. Rev 12:1 in Luther reads exactly
+"Und es erschien ein groß Zeichen im Himmel: ein Weib, mit der Sonne bekleidet, und der Mond
+unter ihren Füßen und auf ihrem Haupt eine Krone von zwölf Sternen" — matching the OCR, even the
+"GOtt" capitalization.
+
+- `_tools/luther_reference.py` fetches Luther text and builds `_derived/verse_reference_table.md`:
+  every detected verse ref with **German (Luther 1545)** and **English (KJV)** side by side (75 refs).
+- Chapters cached in `_derived/luther_cache/`.
+- Fixed (replaced garbled OCR quote with exact KJV) in the book:
+  - **Revelation 11:19–12:12**
+  - **Revelation 1:4–6**
+
+Workflow for remaining garbled Bible quotes: identify the verse → check German against Luther
+(`verse_reference_table.md`) → put exact KJV in the English text.
