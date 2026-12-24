@@ -177,6 +177,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--source', required=True)
     ap.add_argument('--out', required=True)
+    ap.add_argument('--no-header-gate', action='store_true', help='Do not wait for a header; process all non-junk lines as text blocks')
     args = ap.parse_args()
 
     with open(args.source, 'r', encoding='utf-8') as f:
@@ -205,7 +206,7 @@ def main():
 
     cur_paras = []
     cur_type = 'text'
-    started = False  # drop leading archive/title-page garbage until first header
+    started = args.no_header_gate  # drop leading archive/title-page garbage until first header
 
     for line in raw_lines:
         s = line.rstrip('\n')
