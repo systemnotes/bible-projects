@@ -872,15 +872,15 @@ that they shall feel against whom they have been contending,
 and whom they have been persecuting in the persons of His believers.
 H. i. Furthermore, they extol the Kingdom of God and of Christ, declaring that it has now become the Lord’s. They proclaim that the Lord is truly advancing through the world—beginning with the mighty of the earth—and is bringing ruin upon those who have ruined the earth. In doing so, He asserts His honor as the rightful Heir and Lord, to whom all nations shall pay homage.
 It is noted—with reference to Revelation 19:12—that He bears not merely one crown, but many. These crowns signify that He is the King of kings and Lord of lords, to whom the kingdoms of this world belong. Moreover, He shares these crowns with others, appointing one to have authority over five cities, and another over ten. Finally, in heaven, they proclaim that the power—the sovereign authority—has been granted to our God and to Christ, so that He may no longer look on idly at the world, nor allow the days of His patience to continue any longer. but rather that He now intends to put on His great strength and power, and—as the Judge of the living and the dead, and as a sovereign King in His kingdom—to make Himself manifest before the eyes of the whole world; of this, the prophet Isaiah speaks in chapter 51, verse 8: "It shall be seen with one's own eyes when the Lord restores Zion; let there be rejoicing, and let the desolate places of Jerusalem join in praise: for the Lord has comforted His people and redeemed Jerusalem; the Lord has bared His holy arm before the eyes of all the nations, so that all the ends of the earth may see the salvation of our God." David, too, sings of this in the Spirit in Psalm 96: "O sing unto the LORD a new song: sing unto the LORD, all the earth. Sing unto the LORD, bless his name; shew forth his salvation from day to day. *(Psalm 96:1–2)* "
-[…] proclaim His salvation from day to day.
+Sing to the Lord, bless His name; proclaim His salvation from day to day.
 Declare His glory among the nations,
 His wonders among all peoples;
 for the Lord is great and highly exalted,
 to be feared above all gods. O nations,
 ascribe to the Lord—ascribe to Him
 glory and strength; ascribe to the Lord the
-glory due His name; bring offerings, and[…] come into His courts; worship the Lord
-[…] holy attire; let the whole world fear Him.
+glory due His name; bring offerings, and come into His courts; worship the Lord
+in holy attire; let the whole world fear Him.
 Say among the nations that the Lord is King,
 and that He has established His kingdom as wide as the world—
 firmly, so that it shall endure—
