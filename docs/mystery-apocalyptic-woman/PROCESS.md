@@ -44,9 +44,9 @@ corrected German text were built and published.
 
 ## Publication
 
-- **Repository:** GitHub `systemnotes/revelation-translation` (source, tools, outputs).
+- **Repository:** GitHub `systemnotes/bible-projects` (source, tools, outputs).
 - **Website:** GitHub Pages, served from `docs/` —
-  https://systemnotes.github.io/revelation-translation/
+  https://systemnotes.github.io/bible-projects/
 - **Formats:** Markdown master, HTML, DOCX, ODT, PDF, plus the scanned PDF and the
   German texts.
 - **Versioning:** `CHANGELOG.md`, frontmatter `version`, and git tags (e.g. `v0.1.0`).

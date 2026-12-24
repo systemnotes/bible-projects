@@ -34,7 +34,7 @@ cp _derived/Revelation_en_book.{html,pdf,docx,odt} docs/
 ## 3. Push to GitHub
 
 ```bash
-gh repo create revelation-translation --public --source=. --remote=origin --push
+gh repo create bible-projects --public --source=. --remote=origin --push
 ```
 (or create the repo in the web UI and `git remote add origin … && git push -u origin main`)
 
@@ -46,10 +46,10 @@ Equivalent API call:
 
 ```bash
 printf '{"source":{"branch":"main","path":"/docs"}}' \
-  | gh api -X POST repos/<user>/revelation-translation/pages --input -
+  | gh api -X POST repos/<user>/bible-projects/pages --input -
 ```
 
-The site goes live at `https://<user>.github.io/revelation-translation/`.
+The site goes live at `https://<user>.github.io/bible-projects/`.
 Every subsequent push to `main` rebuilds it automatically.
 
 ## 5. Later updates

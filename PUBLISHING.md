@@ -10,7 +10,7 @@ Three places we can publish, with tradeoffs. **Nothing has been pushed anywhere 
 
 ```bash
 cd /home/scottm/projects/bible/revelation
-gh repo create revelation-translation --public --source=. --remote=origin --push
+gh repo create bible-projects --public --source=. --remote=origin --push
 ```
 
 Or make it private with `--private` (GitHub Pages on private repos requires a paid plan).
@@ -29,13 +29,13 @@ Enable Pages from the `docs/` folder on `main`:
 
 ```bash
 # after the repo exists on GitHub:
-gh api -X PUT repos/systemnotes/revelation-translation/pages \
+gh api -X PUT repos/systemnotes/bible-projects/pages \
   -f 'source[branch]=main' -f 'source[path]=/docs'
 ```
 
 (Or via web: Settings → Pages → Source: Deploy from a branch → `main` / `/docs`.)
 
-Result: `https://systemnotes.github.io/revelation-translation/`
+Result: `https://systemnotes.github.io/bible-projects/`
 
 The landing page links to the readable HTML book and to download formats — exactly what you described.
 
