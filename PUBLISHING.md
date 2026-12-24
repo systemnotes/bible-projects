@@ -1,6 +1,6 @@
 # Publishing Guide
 
-Three places we can publish, with tradeoffs. **Nothing has been pushed anywhere yet.**
+Three places we can publish, with tradeoffs.
 
 ---
 
@@ -19,31 +19,23 @@ Or make it private with `--private` (GitHub Pages on private repos requires a pa
 
 **Repo size note:** ~18 MB, dominated by the 9.5 MB source PDF. That's fine for GitHub (100 MB hard limit per file). If the repo grows, consider Git LFS for PDFs.
 
+The repo was created and pushed — see commit history. Current HEAD is on `main`.
+
 ---
 
 ## 2. GitHub Pages (free, static site)
 
-The `docs/` folder is already prepared: `index.html` landing page + `Revelation_en_book.html` + PDF/DOCX/ODT downloads + `.nojekyll`.
+The `docs/` folder is already prepared: `index.html` landing page + `mystery-apocalyptic-woman/` (project) containing the book formats, German texts, scanned PDF, CHANGELOG, and `.nojekyll`.
 
-Enable Pages from the `docs/` folder on `main`:
+The landing page and project page are served from GitHub Pages:
 
-```bash
-# after the repo exists on GitHub:
-gh api -X PUT repos/systemnotes/bible-projects/pages \
-  -f 'source[branch]=main' -f 'source[path]=/docs'
-```
+> https://systemnotes.github.io/bible-projects/
 
-(Or via web: Settings → Pages → Source: Deploy from a branch → `main` / `/docs`.)
+Enable Pages from the `docs/` folder on `main` (already done; automatic on push).
 
 Result: `https://systemnotes.github.io/bible-projects/`
 
-The landing page links to the readable HTML book and to download formats — exactly what you described.
-
-**Note:** the docs / PDF should be regenerated and re-copied into `docs/` after any translation change:
-```bash
-pandoc _derived/Revelation_en_book.md -o docs/Revelation_en_book.html --standalone --toc
-cp _derived/Revelation_en_book.{pdf,docx,odt} docs/
-```
+The landing page links to the readable HTML book and to download formats.
 
 ---
 
@@ -93,6 +85,6 @@ ia upload revelation-petersen-en \
 
 ## Suggested order
 
-1. `gh repo create … --push` (repo)
-2. Enable Pages on `docs/` (website with downloads)
-3. When the translation is final: archive.org upload via `ia`
+1. `gh repo create … --push` (repo) — done.
+2. Enable Pages on `docs/` (website with downloads) — done, live at `https://systemnotes.github.io/bible-projects/`.
+3. When the translation is final: archive.org upload via `ia` (optional; after final text).

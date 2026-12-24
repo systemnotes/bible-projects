@@ -3,6 +3,24 @@
 Notable changes to the English translation, German source text, and tooling.
 Versioning is [semantic](https://semver.org/): MAJOR.MINOR.PATCH.
 
+## [0.1.1] — 2026-12-23
+
+### Translation
+- Filled 7 of the 223 `[…]` OCR gaps (now 216 remaining), verified against the improved
+  300 dpi Tesseract German (`Revelation_de_tesseract300_filled.txt`) and the KJV:
+  Rev 5:5 seal wording, Rev 12:11→12:12 transition, the "God, nor were they deemed
+  worthy" line, and others.
+
+### Documentation
+- Added `_derived/report_log.md` — an index of every derived file and report with its
+  purpose, generating tool, consumers, and status.
+- Updated `PUBLISHING_STEPS.md` (high-level publish flow) and `PROCESS.md`.
+- Updated `PUBLISHING.md` with the current repo/Pages state.
+
+### Tooling
+- Added `_tools/fill_kjv_gaps.py` — experimental detector for `[…]` gaps that sit
+  inside a KJV quotation.
+
 ## [0.1.0] — 2026-12-23
 
 First public release.
