@@ -51,6 +51,13 @@ corrected German text were built and published.
   German texts.
 - **Versioning:** `CHANGELOG.md`, frontmatter `version`, and git tags (e.g. `v0.1.0`).
 
+## OCR tips
+
+- The scan has a **catchword** at the foot of most pages (the first word repeated from the top of the
+  next page). This helps reconnect a page's last line with the next page's first word.
+- Quarter-inch dark spots can hurt OCR; contrast/threshold tweaks were tried, but 300 dpi was the
+  main improvement.
+
 ## Known limitations
 
 - Some source sections are out of order (a scan/column artifact).
