@@ -25,6 +25,18 @@ _tools/get_kjv_verse.py       -> KJV verse lookup helper
 ```
 Swap `--source` (and keep `--kjv`) to run the same pipeline on another text.
 
+## Reuse checklist for another German document
+
+- Place the German OCR at the project root (e.g. `NewDoc_de.txt`) and the KJV
+  at `sources/raw/kjv.txt` (already present; tab-separated `Book Chapter:Verse<TAB>Text`).
+- Run each `_tools/*.py` script with `--help` for flags. Stages above are numbered
+  so they run in order; outputs go to `_derived/` (git-ignored regenerables where
+  appropriate).
+- The `fill_kjv_gaps.py` tool (new in this session) auto-detects `[…]` gaps that sit
+  inside a KJV quotation and attempts to fill the missing middle with exact KJV wording.
+- After assembling the Markdown master, regenerate DOCX/ODT/HTML/PDF and copy into
+  `docs/`; commit + push republishes GitHub Pages automatically.
+
 ## Publish
 - **`PUBLISHING.md`** — how to publish to GitHub, GitHub Pages (site from `docs/`), and archive.org
 - **`docs/`** — ready-to-serve GitHub Pages site: `index.html` landing page + HTML book + PDF/DOCX/ODT downloads
