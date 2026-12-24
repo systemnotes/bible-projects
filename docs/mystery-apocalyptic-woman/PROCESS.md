@@ -64,19 +64,6 @@ corrected German text were built and published.
 - Residual prose `[…]` gaps remain where the OCR was illegible.
 - Greek and Latin words in the original were generally lost to OCR.
 
-## Reports index
-
-Purpose, provenance, and status of every derived file and report are documented in
-`_derived/report_log.md` (in the repository). The report includes:
-
-- **Pipeline and alignment reports:** `align_report.md`, `kjv_align_report.jsonl`,
-  `verse_reference_table.md`, `blocks_de.jsonl`
-- **OCR quality and comparison:** `ocr_comparison.md`, `ocr_comparison300.md`,
-  `ocr_gaps_report.md`, `missing_text_areas.md`, `gaps_pages/`
-- **English book formats:** `Revelation_en_book.{md,html,docx,odt,pdf}`
-- **German texts:** `Revelation_de_luther_filled.txt`, `Revelation_de_tesseract300_filled.txt`
-- **Gap-fill progress log:** chronological record of `[…]` markers resolved (223 → 216 so far)
-
 ## Reproduce
 
 Commands for the individual stages are in `README.md`, `PUBLISHING.md`, and the docstrings
