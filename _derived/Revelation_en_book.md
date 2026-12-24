@@ -1232,19 +1232,19 @@ last days, embraces Christ Jesus in faith?
 Who is this woman, clothed with the sun,
 having the moon beneath her feet,
 and upon her head a crown of twelve stars?
-[…] so that he might devour her child—[the child] who
-is cast down by the angels?
+2. The one who in the last time is made pregnant by the Spirit, and has great anguish in her labour pains?
+3. On whose account the dragon sets himself and lies in wait, that he might devour her child—[the child] over whom Michael keeps watch, who with his angels …?
 4. This must surely be something of great significance,
 a momentous birth, which comes to pass in the
 latter times, at the end of the days.
 5. Yes, indeed, it is a great sign in the
 heavens: the Jewish Church brings forth
 Christ in the spirit during the latter times, and is converted.
-6. I pondered within myself: could it be that the Lord[…] in short, has He not given a revelation concerning the conversion of His own people—a matter to which the Holy Scriptures bear such abundant witness through the mouths of His prophets?
+6. I pondered within myself: could it be that the Lord in His Revelation has not testified of the conversion of His own people—a matter to which the Holy Scriptures bear such abundant witness through the mouths of His prophets?
 7. Behold, the Lord then opened to me this wondrous vision of the woman:
 I know—and can also provide proof—that this signifies the conversion of Israel.
 8. He showed me who the "seed of the woman" are—those against whom the dragon goes forth to wage war; he contends specifically against the one hundred and forty-four thousand who appear in the end times.
-This is the seed from the lineage of Jacob: they are of Jewish blood, they keep the commandments of God, and they hold fast to the testimony[…] The woman shall encompass the man and cleave to him in the end times. 22. Then the Jewish Church shall be clothed with the Sun of Righteousness; she shall have the moon beneath her feet and shall change no more.
+This is the seed from the lineage of Jacob: they are of Jewish blood, they keep the commandments of God, and they hold fast to the testimony of Jesus. 10. The woman shall encompass the man and cleave to him in the end times. 22. Then the Jewish Church shall be clothed with the Sun of Righteousness; she shall have the moon beneath her feet and shall change no more.
 13. She shall have a crown of twelve stars upon her head: these are the twelve apostles of the Lord, with whose teaching she adorns herself and from whom she draws her light.
 14. She shall endure great hardship before she brings forth Christ in the Spirit; yet the Lord shall break all her bonds and cast away her unbelief and doubt.
 15. The Dragon shall press her hard, seeking to destroy this birth; he shall not gladly behold her—she who has long remained in unbelief—turning back [to the Lord].
