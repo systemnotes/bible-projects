@@ -1,0 +1,34 @@
+Im Internet (HTML Quelltext):
+© Herzog August Bibliothek Wolfenbüttel &lt;«a href="[Persistent URL]">Persistent
+URL</a>&gt;
+oder
+© HAB Wolfenbüttel &lt;«a href="[ Persistent URL]">[Signatur]</a>&gt; EINE
+Z.B. Herzog August Bibliothek Wolfenb&4xOOFC;ttel &lt;«a href="
+http://diglib.hab.de/inkunabeln/14-astron/start.htm"»14 Astron.</a>
+Wenn sich auf der Seite eine zusätzliche Angabe zur Autorin oder Autor eines Beitrages findet,
+z.B. € [Autorname] ist folgende Form einzuhalten:
+Im Druck:
+© [Autorname]. Work originally published by HAB Wolfenbüttel «Persistent URL» Ey sn
+Im Internet (HTML Quelltext):
+© [Autorname]. Work originally published by HAB Wolfenb&4xOOFC;ttel &lt;«a href="[Persistent
+URL]">Persitent URL oder Signatur</a>&gt;
+Z.B © Flemming Schock. Work originally published by HAB Wolfenb&#xOOFG;ttel &lt;«a href="
+http://diglib.hab.de/edoc/ed000155/start.htm "> http://diglib.hab.de/edoc/ed000155/start.htm
+«/a»&gt; (GIII
+
+b) Bei der Bereitstellung unter gleichen Bedingungen ist zu beachten, dass das Werk frei,
+unentgeltlich und im Geiste der Förderung der Kultur und Wissenschaften zur Verfügung gestellt
+werden muss. Sofern dies gewährleistet ist, ist auch eine kommerzielle Nutzung, z.B. in der
+Wikipedia oder einem Open Access, unter CC BY-SA publizierenden wissenschaftlichen Verlag
+möglich. Nicht unter diese Lizenz fallen typische kommerzielle Produkte wie Verlagszeitschriften,
+die Nutzer kostenpflichtig erwerben müssen, zugangsbeschränkte Online-Angebote sowie
+Nutzungsarten, die ausschließlich auf Werbung oder andere nicht-wissenschaftliche Zwecke
+zielen. Für alle zuletzt genannten Fälle muss eine kostenpflichtige Sondernutzung vereinbart
+werden.
+Nicht frei über die Homepage der Bibliothek verfügbare Angebote unterliegen gesonderten
+Nutzungsregeln, die von der Auskunft der Bibliothek (auskunft@hab.de) erfragt werden können.
+Im Übrigen gilt die Benutzungsordnung für Landesbibliotheken und die Gebührenordnung für die
+Bibliotheken des Landes Niedersachsen in der jeweils gültigen Fassung in Verbindung mit dem
+Niedersächsischen Verwaltungskostengesetz.
+
+Der Direktor (2013-03-01)

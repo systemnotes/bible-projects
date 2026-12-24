@@ -33,3 +33,7 @@ _derived/page_images/
 # ---- Logs / temp ----
 *.log
 *.tmp
+
+# ---- Large source scan (over GitHub 100MB limit) ----
+# New project source: download from https://diglib.hab.de/drucke/c-300-2f-helmst/start.htm
+drucke_c-300-2f-helmst_*.pdf
